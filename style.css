@@ -387,3 +387,11 @@ details li::before {
     transition: none;
   }
 }
+
+.letter .label {
+  line-height: 1.6;
+}
+
+.letter .sub [lang="zh-Hant"] {
+  font-family: var(--font-zh);
+}
