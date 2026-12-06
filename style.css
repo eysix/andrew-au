@@ -313,6 +313,10 @@ details li::before {
   color: var(--muted);
 }
 
+.letter .label + p:not(.sub) {
+  margin-top: 36px;
+}
+
 .signoff {
   margin-top: 2.5em;
 }
