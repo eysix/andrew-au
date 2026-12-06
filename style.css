@@ -310,6 +310,7 @@ details li::before {
 }
 
 .letter .sub {
+  margin: 10px 0 40px;
   color: var(--muted);
 }
 
