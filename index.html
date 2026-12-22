@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Andrew Au</title>
   <meta name="description" content="Andrew Au, Computer Science student at the University of Waterloo and software engineer.">
-  <meta name="theme-color" content="#0b1533">
+  <meta name="theme-color" content="#0b1533" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f4ec" media="(prefers-color-scheme: light)">
   <meta property="og:title" content="Andrew Au">
   <meta property="og:description" content="Andrew Au, Computer Science student at the University of Waterloo and software engineer.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andrewau.is-a.dev/">
   <meta property="og:image" content="https://andrewau.is-a.dev/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -16,11 +18,27 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="google-site-verification" content="m9mJyhY11JqWKPyVewiC2XOzXXjRgCaggI8fl-04_0U">
   <link rel="canonical" href="https://andrewau.is-a.dev/">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Andrew Au", "url": "https://andrewau.is-a.dev/", "jobTitle": "Software Engineer Intern", "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Waterloo"}, "sameAs": ["https://github.com/eysix", "https://www.linkedin.com/in/andrewuau/"]}</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Andrew Au",
+    "url": "https://andrewau.is-a.dev/",
+    "jobTitle": "Software Engineer Intern",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Waterloo"
+    },
+    "sameAs": [
+      "https://github.com/eysix",
+      "https://www.linkedin.com/in/andrewuau/"
+    ]
+  }
+  </script>
   <link rel="icon" href="assets/monkey.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="theme.js"></script>
 </head>
@@ -41,6 +59,8 @@
     </header>
 
     <main>
+      <h1 class="visually-hidden">Andrew Au</h1>
+
       <section>
         <h2 class="label">Work</h2>
         <p class="sub">places i've worked as a software engineering intern</p>
@@ -56,83 +76,83 @@
           </ul>
         </details>
       </article>
-      <article class="entry" id="carta">
-        <h3>Launched collaborative editing for funding documents at <a href="https://carta.com/">Carta</a></h3>
-        <p class="meta">Summer 2025 · Backend Engineer Intern · Kitchener · Celery, S3</p>
-        <details>
-          <summary>more</summary>
-          <ul>
-            <li>Launched collaborative editing so multiple stakeholders can complete funding documents at the same time, on a platform that has facilitated over $14B in private funding.</li>
-            <li>Resolved about 30% of the team's recurring on-call tickets with a product-wide fix that prevents invalid contact entries on fund agreements.</li>
-            <li>Deployed a Celery task that turns investor data into Excel summaries on S3 in under 10 seconds.</li>
-          </ul>
-        </details>
-      </article>
-      <article class="entry" id="sps">
-        <h3>Built analytics workflows and data pipelines at <a href="https://www.spscommerce.com/">SPS Commerce</a></h3>
-        <p class="meta">Winter 2025 · Software Engineer Intern · Brampton · REST, Databricks, SQL</p>
-        <details>
-          <summary>more</summary>
-          <ul>
-            <li>Built user-facing features and REST APIs, including an activity log for securable attributes and a workflow behind 500+ daily Excel downloads for retailer analytics.</li>
-            <li>Built an ETL pipeline for 200K+ user account records using Databricks and the Medallion Architecture, contributing to Databricks standards adopted by 3 teams.</li>
-          </ul>
-        </details>
-      </article>
-      <article class="entry" id="medme">
-        <h3>Sped up booking for 3,000+ pharmacies at <a href="https://www.medmehealth.com/">MedMe Health</a></h3>
-        <p class="meta">Summer 2024 · Full-Stack Software Engineer Intern · Toronto · SendGrid, AWS Lambda, Serverless</p>
-        <details>
-          <summary>more</summary>
-          <ul>
-            <li>Implemented multi-service booking flows for 3,000+ pharmacies across North America, cutting average booking time from 5 minutes to 3.</li>
-            <li>Built a microservice that attaches calendar files to patient emails using SendGrid, AWS Lambda and Serverless, raising email engagement by 25%.</li>
-            <li>Led UI/UX improvements with product design, creating two design system components and improving responsiveness across the platform.</li>
-          </ul>
-        </details>
-      </article>
-      <article class="entry" id="peekapak">
-        <h3>Made end-to-end tests faster and leaner at <a href="https://www.peekapak.com/">Peekapak</a></h3>
-        <p class="meta">Fall 2023 · Software QA Analyst · Toronto · Cypress</p>
-        <details>
-          <summary>more</summary>
-          <ul>
-            <li>Wrote and maintained end-to-end Cypress tests, refactoring smoke tests to run 30% faster with 34% less code.</li>
-            <li>Led test planning for the platform, including smoke and regression testing.</li>
-          </ul>
-        </details>
-      </article>
+        <article class="entry" id="carta">
+          <h3>Launched collaborative editing for funding documents at <a href="https://carta.com/">Carta</a></h3>
+          <p class="meta">Summer 2025 · Backend Engineer Intern · Kitchener · Celery, S3</p>
+          <details>
+            <summary>more</summary>
+            <ul>
+              <li>Launched collaborative editing so multiple stakeholders can complete funding documents at the same time, on a platform that has facilitated over $14B in private funding.</li>
+              <li>Resolved about 30% of the team's recurring on-call tickets with a product-wide fix that prevents invalid contact entries on fund agreements.</li>
+              <li>Deployed a Celery task that turns investor data into Excel summaries on S3 in under 10 seconds.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="entry" id="sps">
+          <h3>Built analytics workflows and data pipelines at <a href="https://www.spscommerce.com/">SPS Commerce</a></h3>
+          <p class="meta">Winter 2025 · Software Engineer Intern · Brampton · REST, Databricks, SQL</p>
+          <details>
+            <summary>more</summary>
+            <ul>
+              <li>Built user-facing features and REST APIs, including an activity log for securable attributes and a workflow behind 500+ daily Excel downloads for retailer analytics.</li>
+              <li>Built an ETL pipeline for 200K+ user account records using Databricks and the Medallion Architecture, contributing to Databricks standards adopted by 3 teams.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="entry" id="medme">
+          <h3>Sped up booking for 3,000+ pharmacies at <a href="https://www.medmehealth.com/">MedMe Health</a></h3>
+          <p class="meta">Summer 2024 · Full-Stack Software Engineer Intern · Toronto · SendGrid, AWS Lambda, Serverless</p>
+          <details>
+            <summary>more</summary>
+            <ul>
+              <li>Implemented multi-service booking flows for 3,000+ pharmacies across North America, cutting average booking time from 5 minutes to 3.</li>
+              <li>Built a microservice that attaches calendar files to patient emails using SendGrid, AWS Lambda and Serverless, raising email engagement by 25%.</li>
+              <li>Led UI/UX improvements with product design, creating two design system components and improving responsiveness across the platform.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="entry" id="peekapak">
+          <h3>Made end-to-end tests faster and leaner at <a href="https://www.peekapak.com/">Peekapak</a></h3>
+          <p class="meta">Fall 2023 · Software QA Analyst · Toronto · Cypress</p>
+          <details>
+            <summary>more</summary>
+            <ul>
+              <li>Wrote and maintained end-to-end Cypress tests, refactoring smoke tests to run 30% faster with 34% less code.</li>
+              <li>Led test planning for the platform, including smoke and regression testing.</li>
+            </ul>
+          </details>
+        </article>
       </section>
 
       <section>
         <h2 class="label">Leadership</h2>
         <p class="sub">building things with student teams</p>
-      <article class="entry" id="electrium">
-        <h3>Led a team of 7 to rebuild the website at <a href="https://electriummobility.com/">Electrium Mobility</a></h3>
-        <p class="meta">Dec 2023 – Apr 2024 · Lead Web Developer · Waterloo · GitHub Actions</p>
-        <details>
-          <summary>more</summary>
-          <ul>
-            <li>Led a team of 7 to rebuild the site in under 4 months, helping secure over $3,000 in funding.</li>
-            <li>Set up a GitHub Actions CI/CD pipeline that cut deployment time from 7 minutes to about 1.</li>
-          </ul>
-        </details>
-      </article>
+        <article class="entry" id="electrium">
+          <h3>Led a team of 7 to rebuild the website at <a href="https://electriummobility.com/">Electrium Mobility</a></h3>
+          <p class="meta">Dec 2023 – Apr 2024 · Lead Web Developer · Waterloo · GitHub Actions</p>
+          <details>
+            <summary>more</summary>
+            <ul>
+              <li>Led a team of 7 to rebuild the site in under 4 months, helping secure over $3,000 in funding.</li>
+              <li>Set up a GitHub Actions CI/CD pipeline that cut deployment time from 7 minutes to about 1.</li>
+            </ul>
+          </details>
+        </article>
       </section>
 
       <section>
         <h2 class="label">Education</h2>
         <p class="sub">where i study</p>
-      <article class="entry" id="education">
-        <h3>Bachelor of Computer Science at the <a href="https://uwaterloo.ca/">University of Waterloo</a></h3>
-        <p class="meta">Sep 2022 – Apr 2027 · 3.9 GPA · Term Distinction</p>
-        <details>
-          <summary>more</summary>
-          <ul>
-            <li>Relevant courses: Object-Oriented Software Development, Data Structures and Data Management, Algorithms, Operating Systems and User Interfaces.</li>
-          </ul>
-        </details>
-      </article>
+        <article class="entry" id="education">
+          <h3>Bachelor of Computer Science at the <a href="https://uwaterloo.ca/">University of Waterloo</a></h3>
+          <p class="meta">Sep 2022 – Apr 2027 · 3.9 GPA · Term Distinction</p>
+          <details>
+            <summary>more</summary>
+            <ul>
+              <li>Relevant courses: Object-Oriented Software Development, Data Structures and Data Management, Algorithms, Operating Systems and User Interfaces.</li>
+            </ul>
+          </details>
+        </article>
       </section>
 
       <section id="skills">
