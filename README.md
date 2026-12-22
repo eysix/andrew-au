@@ -13,7 +13,12 @@ light/dark toggle (it follows the system setting until a visitor picks one).
 
 ## Run locally
 
-Open `index.html` in a browser, or use the VS Code Live Server extension.
+```sh
+npx serve
+```
+
+Links between pages have no `.html` (`/about`, not `/about.html`), so use a server that
+supports clean URLs. Opening the files directly breaks the menu links.
 
 ## Update content
 
@@ -22,9 +27,9 @@ Open `index.html` in a browser, or use the VS Code Live Server extension.
 
 ## Deploy
 
-Hosted on GitHub Pages at https://eysix.github.io/andrew-au/ (Settings → Pages → Deploy
-from a branch → `main`, `/ (root)`). Every push to `main` redeploys the site. All links are
-relative, so the site works under the `/andrew-au/` path as-is.
+Hosted on GitHub Pages at https://andrewau.is-a.dev/ (Settings → Pages → Deploy from a
+branch → `main`, `/ (root)`). Every push to `main` redeploys the site. The custom domain is
+set by the `CNAME` file.
 
-No custom domain yet. When one is ready, add a `CNAME` file with the domain and set the same
-domain under Settings → Pages → Custom domain.
+If the domain changes, update `CNAME`, `robots.txt`, `sitemap.xml`, and the canonical, `og:`
+and JSON-LD URLs in the HTML files.
